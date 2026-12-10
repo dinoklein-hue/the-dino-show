@@ -60,3 +60,8 @@ dialog::backdrop{background:#000d}
 nav{flex-wrap:wrap;row-gap:8px}
 @media(max-width:900px){.appearance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.appearance-grid{grid-template-columns:1fr}}
+
+.about{gap:clamp(24px,6vw,72px);grid-template-columns:minmax(0,0.8fr) minmax(0,1fr)}
+.about-portrait{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line);justify-self:center}
+.about-copy>p:not(.eyebrow){color:var(--muted);max-width:440px;margin:0}
+@media(max-width:720px){.about{grid-template-columns:1fr}.about-portrait{max-width:340px}}
