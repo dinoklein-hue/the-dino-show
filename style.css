@@ -77,3 +77,7 @@ nav a[aria-current="page"]{color:var(--accent);font-weight:700}
 .home-about .button{margin-top:22px}
 body:has(nav a[aria-current="page"]:not([href="index.html"])) main{min-height:65vh}
 @media(max-width:540px){nav{column-gap:13px;font-size:.85rem}.section-heading{align-items:flex-start}.home-preview{padding-block:28px}}
+
+.foot{flex-wrap:wrap}
+.footer-youtube{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.footer-youtube svg{flex-shrink:0}
