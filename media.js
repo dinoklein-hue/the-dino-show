@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show  MYC Agnew, Carlos Ramirez, and Devin Reeve",
+      "src": "https://www.youtube-nocookie.com/embed/CdG9EhcQA1M",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/CdG9EhcQA1M/hqdefault.jpg"
+    },
+    {
       "title": "Metropolitan Society Mixer",
       "src": "https://www.youtube-nocookie.com/embed/IN829kEmfJc",
       "embed": true,
