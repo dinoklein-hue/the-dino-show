@@ -29,7 +29,7 @@ viewer.addEventListener('click', event => {
 });
 
 function renderMedia(items, container, type) {
-  if (!items.length) return;
+  if (!items?.length || !document.querySelector(container)) return;
 
   const cards = items.map(item => {
     const button = document.createElement('button');
@@ -62,3 +62,5 @@ function renderMedia(items, container, type) {
 
 renderMedia(window.dinoMedia.interviews, '#interview-list', 'interview');
 renderMedia(window.dinoMedia.photos, '#photo-list', 'photo');
+
+renderMedia(window.dinoMedia.appearances, '#appearance-list', 'interview');
