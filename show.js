@@ -31,7 +31,9 @@ viewer.addEventListener('click', event => {
 function renderMedia(items, container, type) {
   if (!items?.length || !document.querySelector(container)) return;
 
-  const cards = items.map(item => {
+  const list = document.querySelector(container);
+  const limit = Number(list.dataset.limit) || items.length;
+  const cards = items.slice(0, limit).map(item => {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'media-card';
@@ -57,7 +59,7 @@ function renderMedia(items, container, type) {
     button.addEventListener('click', () => openMedia(item, type));
     return button;
   });
-  document.querySelector(container).replaceChildren(...cards);
+  list.replaceChildren(...cards);
 }
 
 renderMedia(window.dinoMedia.interviews, '#interview-list', 'interview');

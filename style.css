@@ -65,3 +65,15 @@ nav{flex-wrap:wrap;row-gap:8px}
 .about-portrait{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line);justify-self:center}
 .about-copy>p:not(.eyebrow){color:var(--muted);max-width:440px;margin:0}
 @media(max-width:720px){.about{grid-template-columns:1fr}.about-portrait{max-width:340px}}
+
+nav a[aria-current="page"]{color:var(--accent);font-weight:700}
+.latest-heading{padding-top:44px;scroll-margin-top:20px}
+.latest-heading h2{margin-bottom:0}
+.home-preview{padding-block:36px;border-bottom:1px solid var(--line)}
+.home-preview h2{font-size:clamp(2rem,4.6vw,3.5rem)}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.section-heading .section-copy{margin-bottom:0}
+.home-about .about-portrait{max-width:300px}
+.home-about .button{margin-top:22px}
+body:has(nav a[aria-current="page"]:not([href="index.html"])) main{min-height:65vh}
+@media(max-width:540px){nav{column-gap:13px;font-size:.85rem}.section-heading{align-items:flex-start}.home-preview{padding-block:28px}}
