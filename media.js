@@ -4,6 +4,18 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show – Stephen Cookson on Arthur's Whisky",
+      "src": "https://www.youtube-nocookie.com/embed/0eSpSva56Wc",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/0eSpSva56Wc/hqdefault.jpg"
+    },
+    {
+      "title": "The Dino Show – Devin Reeve on Transient",
+      "src": "https://www.youtube-nocookie.com/embed/Zsk3tCCzohE",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/Zsk3tCCzohE/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show  MYC Agnew, Carlos Ramirez, and Devin Reeve",
       "src": "https://www.youtube-nocookie.com/embed/CdG9EhcQA1M",
       "embed": true,
