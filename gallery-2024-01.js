@@ -6,4 +6,3 @@ const januaryPhotos = Array.from({ length: 124 }, (_, index) => {
   };
 });
 
-renderMedia(januaryPhotos, '#january-photo-list', 'photo');

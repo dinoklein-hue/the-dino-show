@@ -1,0 +1,10 @@
+.album-controls,.album-navigation{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-block:20px}
+.album-controls label{display:grid;gap:5px;font-weight:700}
+.album-controls select{font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 12px;min-height:44px}
+.album-controls select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#album-title{margin:0;font:700 clamp(1.75rem,4vw,2.6rem)/1.15 var(--display)}
+.album-carousel{display:block;max-width:800px}
+.album-carousel .media-card img{aspect-ratio:auto;max-height:65vh;object-fit:contain}
+.album-navigation[hidden]{display:none}
+.album-navigation button{cursor:pointer;color:inherit}
+.album-navigation button:disabled{opacity:.5;cursor:default}
