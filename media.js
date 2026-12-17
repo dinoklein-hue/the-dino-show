@@ -4,6 +4,18 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show   Ryan Bifulco on Punk Rock Lottery",
+      "src": "https://www.youtube-nocookie.com/embed/c3-4hB7ZqAc",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/c3-4hB7ZqAc/hqdefault.jpg"
+    },
+    {
+      "title": "Dino Show   Dr  Kevin McGuire",
+      "src": "https://www.youtube-nocookie.com/embed/N4kpj-QrqpI",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/N4kpj-QrqpI/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show – Stephen Cookson on Arthur's Whisky",
       "src": "https://www.youtube-nocookie.com/embed/0eSpSva56Wc",
       "embed": true,
