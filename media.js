@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show   Chandra Chamois on Nu Power and Just1Thought",
+      "src": "https://www.youtube-nocookie.com/embed/efu8p337asA",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/efu8p337asA/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show   Ryan Bifulco on Punk Rock Lottery",
       "src": "https://www.youtube-nocookie.com/embed/c3-4hB7ZqAc",
       "embed": true,
