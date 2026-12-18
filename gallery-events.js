@@ -3,7 +3,7 @@ const galleryEvents = [
   { id: 'november-2026', title: 'The Wrap Party', cover: 'gallery/2026-11-15/img-4852.webp', photos: window.dinoMedia.photos },
   {
     id: 'heart-of-hollywood',
-    title: 'Heart of Hollywood Red Carpet Members Event',
+    title: 'Heart of Hollywood Red Carpet Event',
     cover: 'gallery/heart-of-hollywood/011.webp',
     photos: Array.from({ length: 37 }, (_, index) => ({
       src: `gallery/heart-of-hollywood/${String(index + 1).padStart(3, '0')}.webp`,
