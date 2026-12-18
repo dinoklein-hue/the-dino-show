@@ -19,4 +19,5 @@
 .event-card[href="#american-film-convention"] img,
 .event-card[href="#a-fragile-flower-premiere"] img,
 .event-card[href="#fortis-femina-wildflower-film-festival"] img,
-.event-highlight[href="gallery.html#fortis-femina-wildflower-film-festival"] img{object-fit:contain;background:var(--surface)}
+.event-card[href="#valle-de-guadalupe-festival"] img,
+.event-highlight[href="gallery.html#valle-de-guadalupe-festival"] img{object-fit:contain;background:var(--surface)}
