@@ -16,4 +16,5 @@
 
 .event-card[href="#january-2024"] img,
 .event-card[href="#million-dollar-mingle"] img,
-.event-highlight[href="gallery.html#million-dollar-mingle"] img{object-fit:contain;background:var(--surface)}
+.event-card[href="#american-film-convention"] img,
+.event-highlight[href="gallery.html#american-film-convention"] img{object-fit:contain;background:var(--surface)}

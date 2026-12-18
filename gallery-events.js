@@ -2,6 +2,14 @@
 const galleryEvents = [
   { id: 'november-2026', title: 'The Wrap Party', cover: 'gallery/2026-11-15/img-4852.webp', photos: window.dinoMedia.photos },
   {
+    id: 'american-film-convention',
+    title: 'American Film Convention',
+    cover: 'gallery/american-film-convention/068.webp',
+    photos: Array.from({ length: 76 }, (_, index) => ({
+      src: `gallery/american-film-convention/${String(index + 1).padStart(3, '0')}.webp`,
+    })),
+  },
+  {
     id: 'million-dollar-mingle',
     title: 'Bentley Polo - Million Dollar Mingle Fashion Show & Red Carpet Event',
     cover: 'gallery/million-dollar-mingle/003.webp',
