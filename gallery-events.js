@@ -1,10 +1,19 @@
 // Add one entry here for each event and point photos at its photo records.
 const galleryEvents = [
-  { id: 'november-2026', title: 'November 15, 2026', photos: window.dinoMedia.photos },
-  { id: 'january-2024', title: 'January 17–29, 2024', photos: januaryPhotos },
+  { id: 'november-2026', title: 'The Wrap Party', cover: 'gallery/2026-11-15/img-4852.webp', photos: window.dinoMedia.photos },
+  {
+    id: 'heart-of-hollywood',
+    title: 'Heart of Hollywood Red Carpet Members Event',
+    cover: 'gallery/heart-of-hollywood/011.webp',
+    photos: Array.from({ length: 37 }, (_, index) => ({
+      src: `gallery/heart-of-hollywood/${String(index + 1).padStart(3, '0')}.webp`,
+    })),
+  },
+  { id: 'january-2024', title: 'Chandler International Film Festival', cover: 'gallery/2024-01/001.webp', photos: januaryPhotos },
 ];
 
-const eventSelect = document.querySelector('#gallery-event');
+const eventList = document.querySelector('#event-list');
+const album = document.querySelector('#gallery-album');
 const viewSelect = document.querySelector('#gallery-view');
 const albumTitle = document.querySelector('#album-title');
 const albumCount = document.querySelector('#album-count');
@@ -16,15 +25,31 @@ const next = document.querySelector('#album-next');
 let photoIndex = 0;
 
 galleryEvents.forEach(event => {
-  eventSelect.add(new Option(event.title, event.id));
+  const card = document.createElement('a');
+  card.className = 'media-card event-card';
+  card.href = '#' + event.id;
+  const image = document.createElement('img');
+  image.src = event.cover;
+  image.alt = '';
+  image.loading = 'lazy';
+  const heading = document.createElement('h3');
+  heading.textContent = event.title;
+  card.append(image, heading);
+  eventList.append(card);
 });
 
 function activeEvent() {
-  return galleryEvents.find(event => event.id === eventSelect.value) ?? galleryEvents[0];
+  return galleryEvents.find(event => '#' + event.id === location.hash);
 }
 
 function renderAlbum() {
   const event = activeEvent();
+  album.hidden = !event;
+  for (const card of eventList.children) {
+    if (card.hash === location.hash) card.setAttribute('aria-current', 'location');
+    else card.removeAttribute('aria-current');
+  }
+  if (!event) return;
   const count = event.photos.length;
   const carousel = viewSelect.value === 'carousel';
   albumTitle.textContent = event.title;
@@ -35,16 +60,20 @@ function renderAlbum() {
   photoList.replaceChildren();
   if (count) {
     const visiblePhotos = carousel ? [event.photos[photoIndex]] : event.photos;
-    renderMedia(visiblePhotos, '#album-photos', 'photo');
+    const firstIndex = carousel ? photoIndex : 0;
+    const titledPhotos = visiblePhotos.map((photo, index) => {
+      const title = event.title + ' · Photo ' + (firstIndex + index + 1);
+      return { ...photo, title, alt: title };
+    });
+    renderMedia(titledPhotos, '#album-photos', 'photo');
   }
   position.textContent = carousel && count ? (photoIndex + 1) + ' of ' + count : '';
 }
 
 function selectFromLink() {
-  const event = galleryEvents.find(entry => '#' + entry.id === location.hash);
-  eventSelect.value = (event ?? galleryEvents[0]).id;
   photoIndex = 0;
   renderAlbum();
+  if (!album.hidden) album.focus();
 }
 
 function changePhoto(offset) {
@@ -54,10 +83,8 @@ function changePhoto(offset) {
   renderAlbum();
 }
 
-eventSelect.addEventListener('change', () => {
-  history.replaceState(null, '', '#' + eventSelect.value);
-  photoIndex = 0;
-  renderAlbum();
+eventList.addEventListener('click', event => {
+  if (event.target.closest('a')?.hash === location.hash) album.focus();
 });
 viewSelect.addEventListener('change', renderAlbum);
 previous.addEventListener('click', () => changePhoto(-1));

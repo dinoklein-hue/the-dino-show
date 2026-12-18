@@ -9,9 +9,9 @@
 <link rel="stylesheet" href="style.css?v=7">
 <script src="media.js?v=6" defer></script>
 <script src="show.js?v=3" defer></script>
-<link rel="stylesheet" href="gallery-events.css">
+<link rel="stylesheet" href="gallery-events.css?v=2">
 <script src="gallery-2024-01.js?v=2" defer></script>
-<script src="gallery-events.js" defer></script>
+<script src="gallery-events.js?v=3" defer></script>
 </head>
 <body>
 <header class="bar"><a class="brand" href="index.html"><i></i> THE DINO SHOW</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="interviews.html">Interviews</a><a href="appearances.html">Featured Appearances</a><a href="gallery.html" aria-current="page">Photo Gallery</a><a href="about.html">About Dino</a></nav></header>
@@ -19,12 +19,12 @@
   <section class="gallery section" id="gallery">
     <div class="wrap">
       <p class="eyebrow"><span></span> EVENT PHOTOGRAPHY</p>
-      <h2>Photo Gallery</h2>
-      <div class="album-controls">
-        <label>Event <select id="gallery-event"></select></label>
+      <h2>Events</h2>
+      <div class="photo-grid" id="event-list"></div>
+      <section id="gallery-album" aria-labelledby="album-title" tabindex="-1" hidden>
+        <div class="album-controls">
         <label>View <select id="gallery-view"><option value="grid">Photo grid</option><option value="carousel">Carousel</option></select></label>
-      </div>
-      <section id="gallery-album" aria-labelledby="album-title">
+        </div>
         <h3 id="album-title"></h3>
         <p id="album-count" class="section-copy"></p>
         <div class="photo-grid" id="album-photos"></div>

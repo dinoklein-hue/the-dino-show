@@ -8,3 +8,8 @@
 .album-navigation[hidden]{display:none}
 .album-navigation button{cursor:pointer;color:inherit}
 .album-navigation button:disabled{opacity:.5;cursor:default}
+
+.event-card{display:block;color:inherit;text-decoration:none}
+.event-card[aria-current="location"],.event-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.event-highlight{max-width:460px}
+#gallery-album{margin-top:32px;scroll-margin-top:88px}

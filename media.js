@@ -48,79 +48,79 @@ window.dinoMedia = {
   ],
   "photos": [
     {
-      "title": "November 15, 2026 · Photo 1",
+      "title": "The Wrap Party · Photo 1",
       "src": "gallery/2026-11-15/img-4905.webp",
-      "alt": "Photo 1 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 1 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 2",
+      "title": "The Wrap Party · Photo 2",
       "src": "gallery/2026-11-15/img-4879.webp",
-      "alt": "Photo 2 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 2 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 3",
+      "title": "The Wrap Party · Photo 3",
       "src": "gallery/2026-11-15/img-4847.webp",
-      "alt": "Photo 3 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 3 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 4",
+      "title": "The Wrap Party · Photo 4",
       "src": "gallery/2026-11-15/img-4852.webp",
-      "alt": "Photo 4 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 4 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 5",
+      "title": "The Wrap Party · Photo 5",
       "src": "gallery/2026-11-15/img-4878.webp",
-      "alt": "Photo 5 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 5 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 6",
+      "title": "The Wrap Party · Photo 6",
       "src": "gallery/2026-11-15/img-4860.webp",
-      "alt": "Photo 6 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 6 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 7",
+      "title": "The Wrap Party · Photo 7",
       "src": "gallery/2026-11-15/img-4912.webp",
-      "alt": "Photo 7 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 7 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 8",
+      "title": "The Wrap Party · Photo 8",
       "src": "gallery/2026-11-15/img-4909.webp",
-      "alt": "Photo 8 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 8 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 9",
+      "title": "The Wrap Party · Photo 9",
       "src": "gallery/2026-11-15/img-0050.webp",
-      "alt": "Photo 9 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 9 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 10",
+      "title": "The Wrap Party · Photo 10",
       "src": "gallery/2026-11-15/img-4886.webp",
-      "alt": "Photo 10 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 10 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 11",
+      "title": "The Wrap Party · Photo 11",
       "src": "gallery/2026-11-15/img-8081.webp",
-      "alt": "Photo 11 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 11 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 12",
+      "title": "The Wrap Party · Photo 12",
       "src": "gallery/2026-11-15/img-4913.webp",
-      "alt": "Photo 12 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 12 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 13",
+      "title": "The Wrap Party · Photo 13",
       "src": "gallery/2026-11-15/img-4903.webp",
-      "alt": "Photo 13 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 13 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 14",
+      "title": "The Wrap Party · Photo 14",
       "src": "gallery/2026-11-15/img-4884.webp",
-      "alt": "Photo 14 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 14 from The Dino Show's The Wrap Party album"
     },
     {
-      "title": "November 15, 2026 · Photo 15",
+      "title": "The Wrap Party · Photo 15",
       "src": "gallery/2026-11-15/img-4888.webp",
-      "alt": "Photo 15 from The Dino Show's November 15, 2026 album"
+      "alt": "Photo 15 from The Dino Show's The Wrap Party album"
     }
   ],
   "appearances": [
