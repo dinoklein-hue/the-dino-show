@@ -2,6 +2,14 @@
 const galleryEvents = [
   { id: 'november-2026', title: 'The Wrap Party', cover: 'gallery/2026-11-15/img-4852.webp', photos: window.dinoMedia.photos },
   {
+    id: 'fortis-femina-wildflower-film-festival',
+    title: 'Fortis Femina Wildflower Film Festival',
+    cover: 'gallery/fortis-femina-wildflower-film-festival/008.webp',
+    photos: Array.from({ length: 8 }, (_, index) => ({
+      src: `gallery/fortis-femina-wildflower-film-festival/${String(index + 1).padStart(3, '0')}.webp`,
+    })),
+  },
+  {
     id: 'a-fragile-flower-premiere',
     title: 'A Fragile Flower Premiere',
     cover: 'gallery/a-fragile-flower-premiere/010.webp',
