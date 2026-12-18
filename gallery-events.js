@@ -2,6 +2,14 @@
 const galleryEvents = [
   { id: 'november-2026', title: 'The Wrap Party', cover: 'gallery/2026-11-15/img-4852.webp', photos: window.dinoMedia.photos },
   {
+    id: 'a-fragile-flower-premiere',
+    title: 'A Fragile Flower Premiere',
+    cover: 'gallery/a-fragile-flower-premiere/010.webp',
+    photos: Array.from({ length: 18 }, (_, index) => ({
+      src: `gallery/a-fragile-flower-premiere/${String(index + 1).padStart(3, '0')}.webp`,
+    })),
+  },
+  {
     id: 'american-film-convention',
     title: 'American Film Convention',
     cover: 'gallery/american-film-convention/068.webp',

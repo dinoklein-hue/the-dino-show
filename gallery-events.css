@@ -17,4 +17,5 @@
 .event-card[href="#january-2024"] img,
 .event-card[href="#million-dollar-mingle"] img,
 .event-card[href="#american-film-convention"] img,
-.event-highlight[href="gallery.html#american-film-convention"] img{object-fit:contain;background:var(--surface)}
+.event-card[href="#a-fragile-flower-premiere"] img,
+.event-highlight[href="gallery.html#a-fragile-flower-premiere"] img{object-fit:contain;background:var(--surface)}
