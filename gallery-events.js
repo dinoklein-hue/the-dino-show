@@ -45,9 +45,11 @@ const galleryEvents = [
     id: 'heart-of-hollywood',
     title: 'Heart of Hollywood Red Carpet Event',
     cover: 'gallery/heart-of-hollywood/011.webp',
-    photos: Array.from({ length: 37 }, (_, index) => ({
-      src: `gallery/heart-of-hollywood/${String(index + 1).padStart(3, '0')}.webp`,
-    })),
+    photos: Array.from({ length: 37 }, (_, index) => index + 1)
+      .filter(number => number !== 31)
+      .map(number => ({
+        src: `gallery/heart-of-hollywood/${String(number).padStart(3, '0')}.webp`,
+      })),
   },
   {
     id: 'cine-gear-expo-la-2024',
