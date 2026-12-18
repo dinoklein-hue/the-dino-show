@@ -55,9 +55,11 @@ const galleryEvents = [
     id: 'cine-gear-expo-la-2024',
     title: 'Cine Gear Expo LA 2024',
     cover: 'gallery/cine-gear-expo-la-2024/038.webp',
-    photos: Array.from({ length: 48 }, (_, index) => ({
-      src: `gallery/cine-gear-expo-la-2024/${String(index + 1).padStart(3, '0')}.webp`,
-    })),
+    photos: Array.from({ length: 48 }, (_, index) => index + 1)
+      .filter(number => number !== 33 && number !== 48)
+      .map(number => ({
+        src: `gallery/cine-gear-expo-la-2024/${String(number).padStart(3, '0')}.webp`,
+      })),
   },
   { id: 'january-2024', title: 'Chandler International Film Festival', cover: 'gallery/2024-01/event-cover.webp', photos: januaryPhotos },
 ];
