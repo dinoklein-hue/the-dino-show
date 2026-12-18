@@ -17,7 +17,7 @@ const galleryEvents = [
       src: `gallery/cine-gear-expo-la-2024/${String(index + 1).padStart(3, '0')}.webp`,
     })),
   },
-  { id: 'january-2024', title: 'Chandler International Film Festival', cover: 'gallery/2024-01/001.webp', photos: januaryPhotos },
+  { id: 'january-2024', title: 'Chandler International Film Festival', cover: 'gallery/2024-01/event-cover.webp', photos: januaryPhotos },
 ];
 
 const eventList = document.querySelector('#event-list');

@@ -13,3 +13,5 @@
 .event-card[aria-current="location"],.event-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .event-highlight{max-width:460px}
 #gallery-album{margin-top:32px;scroll-margin-top:88px}
+
+.event-card[href="#january-2024"] img{object-fit:contain;background:var(--surface)}
