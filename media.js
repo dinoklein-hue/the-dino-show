@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show   Maximos Thorn on Closer to the Line",
+      "src": "https://www.youtube-nocookie.com/embed/h8d784Cvg6E",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/h8d784Cvg6E/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show   Chandra Chamois on Nu Power and Just1Thought",
       "src": "https://www.youtube-nocookie.com/embed/efu8p337asA",
       "embed": true,
