@@ -155,12 +155,6 @@ window.dinoMedia = {
       "poster": "https://i.ytimg.com/vi/uyyEmHWzXs8/hqdefault.jpg"
     },
     {
-      "title": "Momentum Monday August 18, 2026.   Featuring Dino \"Mr.Klean\" Klein",
-      "src": "https://www.youtube-nocookie.com/embed/Vapzw99gX2M",
-      "embed": true,
-      "poster": "https://i.ytimg.com/vi/Vapzw99gX2M/hqdefault.jpg"
-    },
-    {
       "title": "Why Every Business Needs AI Now | Dino Klein | AI Artificial Intelligence Day 2026",
       "src": "https://www.youtube-nocookie.com/embed/KhgNJmwOIJo",
       "embed": true,
