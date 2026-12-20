@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show Jack Carlisle on Acting and Criminal Minds",
+      "src": "https://www.youtube-nocookie.com/embed/4pzG0iEz9zA",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/4pzG0iEz9zA/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show   Maximos Thorn on Closer to the Line",
       "src": "https://www.youtube-nocookie.com/embed/h8d784Cvg6E",
       "embed": true,
