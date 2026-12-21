@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show   Carlos Ramirez on Writing and Creative Independence",
+      "src": "https://www.youtube-nocookie.com/embed/mLUl7ZlX3kQ",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/mLUl7ZlX3kQ/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show Jack Carlisle on Acting and Criminal Minds",
       "src": "https://www.youtube-nocookie.com/embed/4pzG0iEz9zA",
       "embed": true,
