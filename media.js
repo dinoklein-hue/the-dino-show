@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "The Dino Show   Kelsey Packwood on Borderline",
+      "src": "https://www.youtube-nocookie.com/embed/8FtmxTi3LUQ",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/8FtmxTi3LUQ/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show   Carlos Ramirez on Writing and Creative Independence",
       "src": "https://www.youtube-nocookie.com/embed/mLUl7ZlX3kQ",
       "embed": true,
