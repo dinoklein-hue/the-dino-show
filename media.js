@@ -4,6 +4,18 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "Dino Show   Lea on Film School and AFM",
+      "src": "https://www.youtube-nocookie.com/embed/DFfbApl3y5o",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/DFfbApl3y5o/hqdefault.jpg"
+    },
+    {
+      "title": "Dino Show   The Director on His Upcoming Short",
+      "src": "https://www.youtube-nocookie.com/embed/f13Hv0UpSfU",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/f13Hv0UpSfU/hqdefault.jpg"
+    },
+    {
       "title": "The Dino Show   Kelsey Packwood on Borderline",
       "src": "https://www.youtube-nocookie.com/embed/8FtmxTi3LUQ",
       "embed": true,
