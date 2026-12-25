@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "Dino Show   Jenna on Gateway",
+      "src": "https://www.youtube-nocookie.com/embed/61WYbvT1e8Y",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/61WYbvT1e8Y/hqdefault.jpg"
+    },
+    {
       "title": "Dino Show   Lea on Film School and AFM",
       "src": "https://www.youtube-nocookie.com/embed/DFfbApl3y5o",
       "embed": true,
