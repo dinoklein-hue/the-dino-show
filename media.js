@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "Dino Show   Jimmy McNichol on Motorsports",
+      "src": "https://www.youtube-nocookie.com/embed/yA7-cFy1IQ4",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/yA7-cFy1IQ4/hqdefault.jpg"
+    },
+    {
       "title": "Dino Show   Jenna on Gateway",
       "src": "https://www.youtube-nocookie.com/embed/61WYbvT1e8Y",
       "embed": true,
