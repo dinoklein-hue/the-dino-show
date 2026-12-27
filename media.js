@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "Dino Show   Julie Jackson on Independent Film",
+      "src": "https://www.youtube-nocookie.com/embed/DZs49SS6QvI",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/DZs49SS6QvI/hqdefault.jpg"
+    },
+    {
       "title": "Dino Show   Jimmy McNichol on Motorsports",
       "src": "https://www.youtube-nocookie.com/embed/yA7-cFy1IQ4",
       "embed": true,
