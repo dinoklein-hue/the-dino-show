@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "Dino Show   Nick on His New Book",
+      "src": "https://www.youtube-nocookie.com/embed/9SUnfPy9yKA",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/9SUnfPy9yKA/hqdefault.jpg"
+    },
+    {
       "title": "Dino Show   Julie Jackson on Independent Film",
       "src": "https://www.youtube-nocookie.com/embed/DZs49SS6QvI",
       "embed": true,
