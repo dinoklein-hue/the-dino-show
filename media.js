@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "Dino Show   Books and Short Stories",
+      "src": "https://www.youtube-nocookie.com/embed/zZbLayhLcl4",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/zZbLayhLcl4/hqdefault.jpg"
+    },
+    {
       "title": "Dino Show   Alicia on Acting and Film",
       "src": "https://www.youtube-nocookie.com/embed/cKKd1V3CLEQ",
       "embed": true,
