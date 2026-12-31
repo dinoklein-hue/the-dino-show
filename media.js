@@ -4,6 +4,12 @@
 window.dinoMedia = {
   "interviews": [
     {
+      "title": "Dino Show   Jeff McGee",
+      "src": "https://www.youtube-nocookie.com/embed/nKgzI0ZtOc0",
+      "embed": true,
+      "poster": "https://i.ytimg.com/vi/nKgzI0ZtOc0/hqdefault.jpg"
+    },
+    {
       "title": "Dino Show   Books and Short Stories",
       "src": "https://www.youtube-nocookie.com/embed/zZbLayhLcl4",
       "embed": true,
